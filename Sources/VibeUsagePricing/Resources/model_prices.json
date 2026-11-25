@@ -1146,6 +1146,11 @@
     "inputPerMillion": 10.0,
     "outputPerMillion": 50.0
   },
+  "gpt-6-astra-healthcare": {
+    "cacheReadPerMillion": 1.0,
+    "inputPerMillion": 10.0,
+    "outputPerMillion": 50.0
+  },
   "gpt-6-astra-law": {
     "cacheReadPerMillion": 1.0,
     "inputPerMillion": 10.0,
@@ -1181,6 +1186,11 @@
     "inputPerMillion": 2.0,
     "outputPerMillion": 10.0
   },
+  "gpt-6.1-sol-healthcare": {
+    "cacheReadPerMillion": 0.1,
+    "inputPerMillion": 2.0,
+    "outputPerMillion": 10.0
+  },
   "gpt-6.1-terra": {
     "cacheReadPerMillion": 0.05,
     "cacheWritePerMillion": 1.25,
@@ -1193,6 +1203,12 @@
     "inputPerMillion": 8.0,
     "outputPerMillion": 40.0
   },
+  "gpt-6.2-astra-healthcare": {
+    "cacheReadPerMillion": 0.4,
+    "cacheWritePerMillion": 10.0,
+    "inputPerMillion": 8.0,
+    "outputPerMillion": 40.0
+  },
   "gpt-6.2-astra-law": {
     "cacheReadPerMillion": 0.4,
     "cacheWritePerMillion": 10.0,
@@ -1200,6 +1216,12 @@
     "outputPerMillion": 40.0
   },
   "gpt-6.2-sol": {
+    "cacheReadPerMillion": 0.1,
+    "cacheWritePerMillion": 2.5,
+    "inputPerMillion": 2.0,
+    "outputPerMillion": 10.0
+  },
+  "gpt-6.2-sol-healthcare": {
     "cacheReadPerMillion": 0.1,
     "cacheWritePerMillion": 2.5,
     "inputPerMillion": 2.0,
@@ -1495,7 +1517,17 @@
     "inputPerMillion": 2.0,
     "outputPerMillion": 6.0
   },
+  "grok-4.6-latest": {
+    "cacheReadPerMillion": 0.5,
+    "inputPerMillion": 2.0,
+    "outputPerMillion": 6.0
+  },
   "grok-4.7": {
+    "cacheReadPerMillion": 0.5,
+    "inputPerMillion": 2.0,
+    "outputPerMillion": 6.0
+  },
+  "grok-4.7-latest": {
     "cacheReadPerMillion": 0.5,
     "inputPerMillion": 2.0,
     "outputPerMillion": 6.0
