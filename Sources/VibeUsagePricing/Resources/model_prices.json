@@ -538,6 +538,10 @@
     "inputPerMillion": 1.5,
     "outputPerMillion": 7.5
   },
+  "gemini-4-live": {
+    "inputPerMillion": 0.75,
+    "outputPerMillion": 4.5
+  },
   "gemini-4-neon": {
     "cacheReadPerMillion": 0.15,
     "inputPerMillion": 3.0,
