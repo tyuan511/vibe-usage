@@ -607,6 +607,11 @@
     "inputPerMillion": 1.5,
     "outputPerMillion": 7.5
   },
+  "gemini-nano-banana-3": {
+    "cacheReadPerMillion": 0.15,
+    "inputPerMillion": 1.5,
+    "outputPerMillion": 7.5
+  },
   "gemini-omni-1.1-flash": {
     "inputPerMillion": 1.5,
     "outputPerMillion": 9.0
@@ -1770,6 +1775,7 @@
     "outputPerMillion": 1.5
   },
   "qwen-max": {
+    "cacheReadPerMillion": 0.32,
     "inputPerMillion": 1.6,
     "outputPerMillion": 6.4
   },
@@ -1958,9 +1964,18 @@
     "inputPerMillion": 0.17,
     "outputPerMillion": 0.25
   },
+  "qwen3.5-flash": {
+    "cacheWritePerMillion": 0.125,
+    "inputPerMillion": 0.1,
+    "outputPerMillion": 0.4
+  },
   "qwen3.5-flash-02-23": {
     "inputPerMillion": 0.065,
     "outputPerMillion": 0.26
+  },
+  "qwen3.5-flash-2026-02-23": {
+    "inputPerMillion": 0.1,
+    "outputPerMillion": 0.4
   },
   "qwen3.5-plus": {
     "cacheWritePerMillion": 0.375,
@@ -2003,6 +2018,18 @@
     "outputPerMillion": 0.13
   },
   "qwen3.7-max": {
+    "cacheReadPerMillion": 0.5,
+    "cacheWritePerMillion": 3.125,
+    "inputPerMillion": 2.5,
+    "outputPerMillion": 7.5
+  },
+  "qwen3.7-max-2026-05-20": {
+    "cacheReadPerMillion": 0.5,
+    "cacheWritePerMillion": 3.125,
+    "inputPerMillion": 2.5,
+    "outputPerMillion": 7.5
+  },
+  "qwen3.7-max-2026-06-08": {
     "cacheReadPerMillion": 0.5,
     "cacheWritePerMillion": 3.125,
     "inputPerMillion": 2.5,
