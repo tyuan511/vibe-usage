@@ -647,6 +647,14 @@
     "inputPerMillion": 1.0,
     "outputPerMillion": 5.0
   },
+  "gemini-transcribe-1": {
+    "inputPerMillion": 1.25,
+    "outputPerMillion": 7.5
+  },
+  "gemini-transcribe-live-1": {
+    "inputPerMillion": 2.5,
+    "outputPerMillion": 15.0
+  },
   "glm-4-32b-0414-128k": {
     "inputPerMillion": 0.1,
     "outputPerMillion": 0.1
