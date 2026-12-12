@@ -737,6 +737,12 @@
     "inputPerMillion": 0.15,
     "outputPerMillion": 0.5
   },
+  "glm-5.4": {
+    "cacheReadPerMillion": 0.26,
+    "cacheWritePerMillion": 0,
+    "inputPerMillion": 1.4,
+    "outputPerMillion": 4.4
+  },
   "glm-5v-turbo": {
     "cacheReadPerMillion": 0.24,
     "inputPerMillion": 1.2,
@@ -1243,6 +1249,12 @@
     "cacheWritePerMillion": 2.5,
     "inputPerMillion": 2.0,
     "outputPerMillion": 10.0
+  },
+  "gpt-6.3-astra": {
+    "cacheReadPerMillion": 0.4,
+    "cacheWritePerMillion": 10.0,
+    "inputPerMillion": 8.0,
+    "outputPerMillion": 40.0
   },
   "grok-3": {
     "cacheReadPerMillion": 0.2,
