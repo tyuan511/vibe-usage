@@ -551,6 +551,10 @@
     "inputPerMillion": 0.1,
     "outputPerMillion": 0.0
   },
+  "gemini-decision-2": {
+    "inputPerMillion": 0.1,
+    "outputPerMillion": 0.0
+  },
   "gemini-embedding-001": {
     "inputPerMillion": 0.15,
     "outputPerMillion": 0
@@ -1191,6 +1195,12 @@
     "inputPerMillion": 0.1,
     "outputPerMillion": 0.5
   },
+  "gpt-6-luna-healthcare": {
+    "cacheReadPerMillion": 0.01,
+    "cacheWritePerMillion": 0.125,
+    "inputPerMillion": 0.1,
+    "outputPerMillion": 0.5
+  },
   "gpt-6-rosalind": {
     "cacheReadPerMillion": 1.0,
     "cacheWritePerMillion": 12.5,
@@ -1215,6 +1225,12 @@
     "outputPerMillion": 10.0
   },
   "gpt-6.1-terra": {
+    "cacheReadPerMillion": 0.05,
+    "cacheWritePerMillion": 1.25,
+    "inputPerMillion": 1.0,
+    "outputPerMillion": 5.0
+  },
+  "gpt-6.1-terra-healthcare": {
     "cacheReadPerMillion": 0.05,
     "cacheWritePerMillion": 1.25,
     "inputPerMillion": 1.0,
@@ -1251,6 +1267,12 @@
     "outputPerMillion": 10.0
   },
   "gpt-6.3-astra": {
+    "cacheReadPerMillion": 0.4,
+    "cacheWritePerMillion": 10.0,
+    "inputPerMillion": 8.0,
+    "outputPerMillion": 40.0
+  },
+  "gpt-6.3-astra-healthcare": {
     "cacheReadPerMillion": 0.4,
     "cacheWritePerMillion": 10.0,
     "inputPerMillion": 8.0,
