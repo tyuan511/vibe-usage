@@ -598,6 +598,11 @@
     "inputPerMillion": 0.35,
     "outputPerMillion": 1.05
   },
+  "gemini-live-1": {
+    "cacheReadPerMillion": 0.0375,
+    "inputPerMillion": 0.75,
+    "outputPerMillion": 4.5
+  },
   "gemini-live-2.5-flash-native-audio": {
     "inputPerMillion": 0.5,
     "outputPerMillion": 2.0
@@ -605,6 +610,11 @@
   "gemini-live-2.5-flash-preview-native-audio-09-2025": {
     "inputPerMillion": 0.5,
     "outputPerMillion": 2.0
+  },
+  "gemini-live-duplex-1": {
+    "cacheReadPerMillion": 0.075,
+    "inputPerMillion": 1.5,
+    "outputPerMillion": 7.5
   },
   "gemini-nano-banana-2.1": {
     "cacheReadPerMillion": 0.15,
