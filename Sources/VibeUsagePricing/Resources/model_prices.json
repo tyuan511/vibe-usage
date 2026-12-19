@@ -533,6 +533,11 @@
     "inputPerMillion": 4.0,
     "outputPerMillion": 20.0
   },
+  "gemini-4-helium-eap": {
+    "cacheReadPerMillion": 0.075,
+    "inputPerMillion": 1.5,
+    "outputPerMillion": 7.5
+  },
   "gemini-4-hydrogen": {
     "cacheReadPerMillion": 0.075,
     "inputPerMillion": 1.5,
@@ -597,6 +602,11 @@
   "gemini-gemma-2-9b-it": {
     "inputPerMillion": 0.35,
     "outputPerMillion": 1.05
+  },
+  "gemini-helium": {
+    "cacheReadPerMillion": 0.075,
+    "inputPerMillion": 1.5,
+    "outputPerMillion": 7.5
   },
   "gemini-live-1": {
     "cacheReadPerMillion": 0.0375,
